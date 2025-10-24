@@ -6,7 +6,7 @@ import (
 	"time"
 
 	"github.com/google/uuid"
-	"github.com/paxel/monorepo/services/user-service/domain"
+	"github.com/wayar/golang-monorepo-multiservice-starter/services/user-service/domain"
 )
 
 // UserUsecase handles user business logic

@@ -4,7 +4,7 @@ import (
 	"time"
 
 	"github.com/gin-gonic/gin"
-	"github.com/paxel/monorepo/lib/logger"
+	"github.com/wayar/golang-monorepo-multiservice-starter/lib/logger"
 )
 
 // LoggingMiddleware logs request details

@@ -1,6 +1,6 @@
 # Contributing Guide
 
-Thank you for considering contributing to the Paxel Monorepo project!
+Thank you for considering contributing to the Monorepo project!
 
 ## Development Setup
 
@@ -12,7 +12,7 @@ Thank you for considering contributing to the Paxel Monorepo project!
 2. **Clone and Setup**:
    ```bash
    git clone <repository-url>
-   cd paxel
+   cd onerepo
    make setup
    ```
 

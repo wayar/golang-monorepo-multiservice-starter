@@ -3,7 +3,7 @@ package calculator
 import (
 	"math"
 
-	"github.com/paxel/monorepo/services/order-service/domain"
+	"github.com/wayar/golang-monorepo-multiservice-starter/services/order-service/domain"
 )
 
 // OrderCalculator handles order-related calculations

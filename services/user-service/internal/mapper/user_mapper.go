@@ -1,7 +1,7 @@
 package mapper
 
 import (
-	"github.com/paxel/monorepo/services/user-service/domain"
+	"github.com/wayar/golang-monorepo-multiservice-starter/services/user-service/domain"
 )
 
 // UserDTO represents user data transfer object (without sensitive data)

@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/paxel/monorepo/lib/config"
+	"github.com/wayar/golang-monorepo-multiservice-starter/lib/config"
 	"github.com/redis/go-redis/v9"
 )
 

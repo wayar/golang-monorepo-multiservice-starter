@@ -1,4 +1,4 @@
-module github.com/paxel/monorepo
+module github.com/wayar/golang-monorepo-multiservice-starter
 
 go 1.21
 

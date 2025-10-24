@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/paxel/monorepo/lib/config"
+	"github.com/wayar/golang-monorepo-multiservice-starter/lib/config"
 	"go.mongodb.org/mongo-driver/mongo"
 	"go.mongodb.org/mongo-driver/mongo/options"
 )

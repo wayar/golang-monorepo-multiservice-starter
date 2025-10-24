@@ -1,7 +1,7 @@
 package mapper
 
 import (
-	"github.com/paxel/monorepo/services/order-service/domain"
+	"github.com/wayar/golang-monorepo-multiservice-starter/services/order-service/domain"
 )
 
 // OrderDTO represents order data transfer object

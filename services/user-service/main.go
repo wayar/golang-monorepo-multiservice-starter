@@ -6,13 +6,13 @@ import (
 	"log"
 
 	"github.com/gin-gonic/gin"
-	"github.com/paxel/monorepo/lib/config"
-	"github.com/paxel/monorepo/lib/logger"
-	"github.com/paxel/monorepo/plugin/cache"
-	"github.com/paxel/monorepo/plugin/database"
-	httpHandler "github.com/paxel/monorepo/services/user-service/delivery/http"
-	"github.com/paxel/monorepo/services/user-service/repository"
-	"github.com/paxel/monorepo/services/user-service/usecase"
+	"github.com/wayar/golang-monorepo-multiservice-starter/lib/config"
+	"github.com/wayar/golang-monorepo-multiservice-starter/lib/logger"
+	"github.com/wayar/golang-monorepo-multiservice-starter/plugin/cache"
+	"github.com/wayar/golang-monorepo-multiservice-starter/plugin/database"
+	httpHandler "github.com/wayar/golang-monorepo-multiservice-starter/services/user-service/delivery/http"
+	"github.com/wayar/golang-monorepo-multiservice-starter/services/user-service/repository"
+	"github.com/wayar/golang-monorepo-multiservice-starter/services/user-service/usecase"
 )
 
 func main() {

@@ -3,7 +3,7 @@ version: '3.8'
 services:
   mysql:
     image: mysql:8.0
-    container_name: paxel-mysql
+    container_name: onerepo-mysql
     environment:
       MYSQL_ROOT_PASSWORD: password
       MYSQL_DATABASE: user_service
@@ -19,7 +19,7 @@ services:
 
   mongodb:
     image: mongo:7.0
-    container_name: paxel-mongodb
+    container_name: onerepo-mongodb
     ports:
       - "27017:27017"
     volumes:
@@ -32,7 +32,7 @@ services:
 
   redis:
     image: redis:7-alpine
-    container_name: paxel-redis
+    container_name: onerepo-redis
     ports:
       - "6379:6379"
     volumes:
@@ -45,7 +45,7 @@ services:
 
   rabbitmq:
     image: rabbitmq:3-management-alpine
-    container_name: paxel-rabbitmq
+    container_name: onerepo-rabbitmq
     ports:
       - "5672:5672"
       - "15672:15672"

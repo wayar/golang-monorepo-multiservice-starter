@@ -6,7 +6,7 @@ import (
 	"fmt"
 
 	_ "github.com/go-sql-driver/mysql"
-	"github.com/paxel/monorepo/lib/config"
+	"github.com/wayar/golang-monorepo-multiservice-starter/lib/config"
 )
 
 // MySQLPlugin implements SQLPlugin for MySQL

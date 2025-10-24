@@ -4,8 +4,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/paxel/monorepo/plugin/database"
-	"github.com/paxel/monorepo/services/order-service/domain"
+	"github.com/wayar/golang-monorepo-multiservice-starter/plugin/database"
+	"github.com/wayar/golang-monorepo-multiservice-starter/services/order-service/domain"
 	"go.mongodb.org/mongo-driver/bson"
 	"go.mongodb.org/mongo-driver/mongo"
 )

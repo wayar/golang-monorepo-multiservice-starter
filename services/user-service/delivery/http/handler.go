@@ -5,8 +5,8 @@ import (
 	"strconv"
 
 	"github.com/gin-gonic/gin"
-	"github.com/paxel/monorepo/lib/response"
-	"github.com/paxel/monorepo/services/user-service/usecase"
+	"github.com/wayar/golang-monorepo-multiservice-starter/lib/response"
+	"github.com/wayar/golang-monorepo-multiservice-starter/services/user-service/usecase"
 )
 
 // UserHandler handles HTTP requests for users

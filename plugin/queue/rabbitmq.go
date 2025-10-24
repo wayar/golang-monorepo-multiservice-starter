@@ -5,7 +5,7 @@ import (
 	"fmt"
 
 	amqp "github.com/rabbitmq/amqp091-go"
-	"github.com/paxel/monorepo/lib/config"
+	"github.com/wayar/golang-monorepo-multiservice-starter/lib/config"
 )
 
 // RabbitMQPlugin implements Plugin for RabbitMQ

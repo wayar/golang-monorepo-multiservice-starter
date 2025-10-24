@@ -7,8 +7,8 @@ import (
 	"time"
 
 	"github.com/google/uuid"
-	"github.com/paxel/monorepo/plugin/queue"
-	"github.com/paxel/monorepo/services/order-service/domain"
+	"github.com/wayar/golang-monorepo-multiservice-starter/plugin/queue"
+	"github.com/wayar/golang-monorepo-multiservice-starter/services/order-service/domain"
 )
 
 // OrderUsecase handles order business logic

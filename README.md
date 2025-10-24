@@ -1,4 +1,4 @@
-# Paxel Monorepo - Clean Architecture Multi-Service
+# Monorepo Starter Project - Clean Architecture Multi-Service
 
 A Go monorepo demonstrating clean architecture principles with multiple microservices, shared libraries, and plugin system.
 

@@ -4,9 +4,9 @@ import (
 	"net/http"
 
 	"github.com/gin-gonic/gin"
-	"github.com/paxel/monorepo/lib/response"
-	"github.com/paxel/monorepo/services/order-service/domain"
-	"github.com/paxel/monorepo/services/order-service/usecase"
+	"github.com/wayar/golang-monorepo-multiservice-starter/lib/response"
+	"github.com/wayar/golang-monorepo-multiservice-starter/services/order-service/domain"
+	"github.com/wayar/golang-monorepo-multiservice-starter/services/order-service/usecase"
 )
 
 // OrderHandler handles HTTP requests for orders

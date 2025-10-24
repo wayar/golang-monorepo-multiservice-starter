@@ -5,8 +5,8 @@ import (
 	"database/sql"
 	"fmt"
 
-	"github.com/paxel/monorepo/plugin/database"
-	"github.com/paxel/monorepo/services/user-service/domain"
+	"github.com/wayar/golang-monorepo-multiservice-starter/plugin/database"
+	"github.com/wayar/golang-monorepo-multiservice-starter/services/user-service/domain"
 )
 
 // MySQLUserRepository implements UserRepository for MySQL

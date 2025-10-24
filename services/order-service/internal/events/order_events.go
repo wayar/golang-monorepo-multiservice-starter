@@ -3,7 +3,7 @@ package events
 import (
 	"time"
 
-	"github.com/paxel/monorepo/services/order-service/domain"
+	"github.com/wayar/golang-monorepo-multiservice-starter/services/order-service/domain"
 )
 
 // OrderEvent represents an order-related event

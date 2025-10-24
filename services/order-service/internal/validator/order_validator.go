@@ -3,7 +3,7 @@ package validator
 import (
 	"fmt"
 
-	"github.com/paxel/monorepo/services/order-service/domain"
+	"github.com/wayar/golang-monorepo-multiservice-starter/services/order-service/domain"
 )
 
 // OrderValidator provides validation for order-related operations

@@ -137,7 +137,7 @@ internal/
 
 1. **Use `internal/` for service-specific code**
    ```go
-   import "github.com/paxel/monorepo/services/user-service/internal/validator"
+   import "github.com/wayar/golang-monorepo-multiservice-starter/services/user-service/internal/validator"
    ```
 
 2. **Create utilities that enhance the service**
@@ -155,7 +155,7 @@ internal/
 1. **Import internal packages from other services**
    ```go
    // ❌ BAD - Order service cannot import User service internals
-   import "github.com/paxel/monorepo/services/user-service/internal/validator"
+   import "github.com/wayar/golang-monorepo-multiservice-starter/services/user-service/internal/validator"
    ```
 
 2. **Put shared code in internal/**

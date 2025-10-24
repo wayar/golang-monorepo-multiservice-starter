@@ -5,7 +5,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/paxel/monorepo/services/user-service/domain"
+	"github.com/wayar/golang-monorepo-multiservice-starter/services/user-service/domain"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
 )
